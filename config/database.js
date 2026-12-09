@@ -15,6 +15,9 @@ const config = {
 };
 
 // Use Aiven CA certificate when available
+// Use Aiven CA certificate when available
+// Use Aiven CA certificate when available
+// Use Aiven CA certificate when available
 const caPath = path.join(
     __dirname,
     "..",
